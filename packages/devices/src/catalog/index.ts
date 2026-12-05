@@ -232,6 +232,7 @@ import device_breville_smartmistglowconnect_humidifier from "./breville_smartmis
 import device_breville_smartmisttop_humidifier from "./breville_smartmisttop_humidifier.js";
 import device_briliant_fan_light from "./briliant_fan_light.js";
 import device_brilliant_5speed_ceilingfan from "./brilliant_5speed_ceilingfan.js";
+import device_brilliant_2262906_lightcontroller from "./brilliant_2262906_lightcontroller.js";
 import device_brilliant_ceiling_fancontroller from "./brilliant_ceiling_fancontroller.js";
 import device_brilliant_double_switch from "./brilliant_double_switch.js";
 import device_brilliant_outdoor_pirswitch from "./brilliant_outdoor_pirswitch.js";
@@ -765,6 +766,7 @@ import device_ihome_autovac_nova from "./ihome_autovac_nova.js";
 import device_ihseno_ztu_presencesensor from "./ihseno_ztu_presencesensor.js";
 import device_ihunt_50_airpurifier from "./ihunt_50_airpurifier.js";
 import device_ihunt_400_airpurifier from "./ihunt_400_airpurifier.js";
+import device_ihunt_v7_litterbox from "./ihunt_v7_litterbox.js";
 import device_ilife_a12_pro_vacuum from "./ilife_a12_pro_vacuum.js";
 import device_ilife_a30_pro_vacuum from "./ilife_a30_pro_vacuum.js";
 import device_ilife_v20_vacuum from "./ilife_v20_vacuum.js";
@@ -2026,6 +2028,7 @@ export const CATALOG: readonly TuyaDeviceEntry[] = [
   device_breville_smartmistglowconnect_humidifier,
   device_breville_smartmisttop_humidifier,
   device_briliant_fan_light,
+  device_brilliant_2262906_lightcontroller,
   device_brilliant_5speed_ceilingfan,
   device_brilliant_ceiling_fancontroller,
   device_brilliant_double_switch,
@@ -2560,6 +2563,7 @@ export const CATALOG: readonly TuyaDeviceEntry[] = [
   device_ihseno_ztu_presencesensor,
   device_ihunt_400_airpurifier,
   device_ihunt_50_airpurifier,
+  device_ihunt_v7_litterbox,
   device_ilife_a12_pro_vacuum,
   device_ilife_a30_pro_vacuum,
   device_ilife_v20_vacuum,
