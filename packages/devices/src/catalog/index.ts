@@ -6,6 +6,7 @@ import device_abalon_bcm700d_curtain from "./abalon_bcm700d_curtain.js";
 import device_abir_x8_vacuum from "./abir_x8_vacuum.js";
 import device_abir_x9_vacuum from "./abir_x9_vacuum.js";
 import device_absina_evcharger from "./absina_evcharger.js";
+import device_acmelec_aet7d_thermostat from "./acmelec_aet7d_thermostat.js";
 import device_adpow_gob6pro_evcharger from "./adpow_gob6pro_evcharger.js";
 import device_advancedfires_1500_fireplace from "./advancedfires_1500_fireplace.js";
 import device_advwin_6l_petfeeder from "./advwin_6l_petfeeder.js";
@@ -230,8 +231,10 @@ import device_breville_smart_air_viral_protect_plus from "./breville_smart_air_v
 import device_breville_smartairconnect_purifier from "./breville_smartairconnect_purifier.js";
 import device_breville_smartmistglowconnect_humidifier from "./breville_smartmistglowconnect_humidifier.js";
 import device_breville_smartmisttop_humidifier from "./breville_smartmisttop_humidifier.js";
+import device_briidea_br157_saltchlorinator from "./briidea_br157_saltchlorinator.js";
 import device_briliant_fan_light from "./briliant_fan_light.js";
 import device_brilliant_5speed_ceilingfan from "./brilliant_5speed_ceilingfan.js";
+import device_brilliant_2262906_lightcontroller from "./brilliant_2262906_lightcontroller.js";
 import device_brilliant_ceiling_fancontroller from "./brilliant_ceiling_fancontroller.js";
 import device_brilliant_double_switch from "./brilliant_double_switch.js";
 import device_brilliant_outdoor_pirswitch from "./brilliant_outdoor_pirswitch.js";
@@ -240,6 +243,7 @@ import device_brilliant_quad_switch from "./brilliant_quad_switch.js";
 import device_brilliant_securitylights from "./brilliant_securitylights.js";
 import device_brilliant_single_switch from "./brilliant_single_switch.js";
 import device_brilliant_triple_switch from "./brilliant_triple_switch.js";
+import device_bringer_bref450_heater from "./bringer_bref450_heater.js";
 import device_brizlabs_string_lights from "./brizlabs_string_lights.js";
 import device_brokton_brst12_airconditioner from "./brokton_brst12_airconditioner.js";
 import device_brustec_br80_poolheater from "./brustec_br80_poolheater.js";
@@ -485,6 +489,7 @@ import device_elspet_cat_litterbox from "./elspet_cat_litterbox.js";
 import device_elspet_orbitie_litterbox from "./elspet_orbitie_litterbox.js";
 import device_em3378_weather_station from "./em3378_weather_station.js";
 import device_em3390tf_weatherstation from "./em3390tf_weatherstation.js";
+import device_embrighten_58185_securitylight from "./embrighten_58185_securitylight.js";
 import device_emerio_dh129238_dehumidifier from "./emerio_dh129238_dehumidifier.js";
 import device_emini_16a_public_evcharger from "./emini_16a_public_evcharger.js";
 import device_emke_orbradptr_towelrack from "./emke_orbradptr_towelrack.js";
@@ -765,6 +770,7 @@ import device_ihome_autovac_nova from "./ihome_autovac_nova.js";
 import device_ihseno_ztu_presencesensor from "./ihseno_ztu_presencesensor.js";
 import device_ihunt_50_airpurifier from "./ihunt_50_airpurifier.js";
 import device_ihunt_400_airpurifier from "./ihunt_400_airpurifier.js";
+import device_ihunt_v7_litterbox from "./ihunt_v7_litterbox.js";
 import device_ilife_a12_pro_vacuum from "./ilife_a12_pro_vacuum.js";
 import device_ilife_a30_pro_vacuum from "./ilife_a30_pro_vacuum.js";
 import device_ilife_v20_vacuum from "./ilife_v20_vacuum.js";
@@ -1069,6 +1075,7 @@ import device_modena_es15sky_waterheater from "./modena_es15sky_waterheater.js";
 import device_modernflames_landscapeproslim_fireplace from "./modernflames_landscapeproslim_fireplace.js";
 import device_modernflames_orion_fireplace from "./modernflames_orion_fireplace.js";
 import device_moebot_s_mower from "./moebot_s_mower.js";
+import device_moes_bat80a_atsswitch from "./moes_bat80a_atsswitch.js";
 import device_moes_bht002_thermostat_c from "./moes_bht002_thermostat_c.js";
 import device_moes_controlpanel from "./moes_controlpanel.js";
 import device_moes_dimmer from "./moes_dimmer.js";
@@ -1801,6 +1808,7 @@ export const CATALOG: readonly TuyaDeviceEntry[] = [
   device_abir_x8_vacuum,
   device_abir_x9_vacuum,
   device_absina_evcharger,
+  device_acmelec_aet7d_thermostat,
   device_adpow_gob6pro_evcharger,
   device_advancedfires_1500_fireplace,
   device_advwin_6l_petfeeder,
@@ -2025,7 +2033,9 @@ export const CATALOG: readonly TuyaDeviceEntry[] = [
   device_breville_smartairconnect_purifier,
   device_breville_smartmistglowconnect_humidifier,
   device_breville_smartmisttop_humidifier,
+  device_briidea_br157_saltchlorinator,
   device_briliant_fan_light,
+  device_brilliant_2262906_lightcontroller,
   device_brilliant_5speed_ceilingfan,
   device_brilliant_ceiling_fancontroller,
   device_brilliant_double_switch,
@@ -2035,6 +2045,7 @@ export const CATALOG: readonly TuyaDeviceEntry[] = [
   device_brilliant_securitylights,
   device_brilliant_single_switch,
   device_brilliant_triple_switch,
+  device_bringer_bref450_heater,
   device_brizlabs_string_lights,
   device_brokton_brst12_airconditioner,
   device_brustec_br80_poolheater,
@@ -2280,6 +2291,7 @@ export const CATALOG: readonly TuyaDeviceEntry[] = [
   device_elspet_orbitie_litterbox,
   device_em3378_weather_station,
   device_em3390tf_weatherstation,
+  device_embrighten_58185_securitylight,
   device_emerio_dh129238_dehumidifier,
   device_emini_16a_public_evcharger,
   device_emke_orbradptr_towelrack,
@@ -2560,6 +2572,7 @@ export const CATALOG: readonly TuyaDeviceEntry[] = [
   device_ihseno_ztu_presencesensor,
   device_ihunt_400_airpurifier,
   device_ihunt_50_airpurifier,
+  device_ihunt_v7_litterbox,
   device_ilife_a12_pro_vacuum,
   device_ilife_a30_pro_vacuum,
   device_ilife_v20_vacuum,
@@ -2864,6 +2877,7 @@ export const CATALOG: readonly TuyaDeviceEntry[] = [
   device_modernflames_landscapeproslim_fireplace,
   device_modernflames_orion_fireplace,
   device_moebot_s_mower,
+  device_moes_bat80a_atsswitch,
   device_moes_bht002_thermostat_c,
   device_moes_controlpanel,
   device_moes_dimmer,
