@@ -1,5 +1,11 @@
 # @open-tuya/devices
 
+## 0.3.5
+
+### Patch Changes
+
+- [#83](https://github.com/cheziyi/open-tuya/pull/83) [`c2ee932`](https://github.com/cheziyi/open-tuya/commit/c2ee93214ad4558a56af84f146635348ee853209) Thanks [@cheziyi-bot](https://github.com/apps/cheziyi-bot)! - Update the catalog to tuya-local's device files at make-all/tuya-local@114d1bf.
+
 ## 0.3.4
 
 ### Patch Changes
