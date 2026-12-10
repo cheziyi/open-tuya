@@ -967,6 +967,7 @@ import device_light_string from "./light_string.js";
 import device_lindasmart_7s_doorbell from "./lindasmart_7s_doorbell.js";
 import device_linkoze_dual_button from "./linkoze_dual_button.js";
 import device_littepets from "./littepets.js";
+import device_livefine_p30_pilldispenser from "./livefine_p30_pilldispenser.js";
 import device_livingcomfort_twinwindow_fan from "./livingcomfort_twinwindow_fan.js";
 import device_livn_arosa_fireplace from "./livn_arosa_fireplace.js";
 import device_liwokit_dimmerswitch from "./liwokit_dimmerswitch.js";
@@ -2769,6 +2770,7 @@ export const CATALOG: readonly TuyaDeviceEntry[] = [
   device_lindasmart_7s_doorbell,
   device_linkoze_dual_button,
   device_littepets,
+  device_livefine_p30_pilldispenser,
   device_livingcomfort_twinwindow_fan,
   device_livn_arosa_fireplace,
   device_liwokit_dimmerswitch,
