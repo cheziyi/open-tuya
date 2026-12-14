@@ -1,5 +1,13 @@
 # @open-tuya/devices
 
+## 0.3.5
+
+### Patch Changes
+
+- [#86](https://github.com/cheziyi/open-tuya/pull/86) [`02d18d2`](https://github.com/cheziyi/open-tuya/commit/02d18d278ca9b0aae81491714b397782b79ade32) Thanks [@cheziyi](https://github.com/cheziyi)! - `CONTROL_NAMES` names `alert`, `powerFactor` and `temperatureCalibrationUnit`, which 20 or more catalog entries now share.
+
+- [#83](https://github.com/cheziyi/open-tuya/pull/83) [`c2ee932`](https://github.com/cheziyi/open-tuya/commit/c2ee93214ad4558a56af84f146635348ee853209) Thanks [@cheziyi-bot](https://github.com/apps/cheziyi-bot)! - Update the catalog to tuya-local's device files at make-all/tuya-local@e9310fa.
+
 ## 0.3.4
 
 ### Patch Changes
