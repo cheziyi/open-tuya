@@ -1,5 +1,13 @@
 # @open-tuya/devices
 
+## 0.3.6
+
+### Patch Changes
+
+- [#88](https://github.com/cheziyi/open-tuya/pull/88) [`26d7134`](https://github.com/cheziyi/open-tuya/commit/26d71346a5bdfa02928e0e82419a294acc77399d) Thanks [@cheziyi](https://github.com/cheziyi)! - `CONTROL_NAMES` names `charge` and `resetMap`, which 20 or more catalog entries now share.
+
+- [#87](https://github.com/cheziyi/open-tuya/pull/87) [`e931bf1`](https://github.com/cheziyi/open-tuya/commit/e931bf189cd629aa2a5166d6ab8170a19f3a5bf5) Thanks [@cheziyi-bot](https://github.com/apps/cheziyi-bot)! - Update the catalog to tuya-local's device files at make-all/tuya-local@c7c6c4a.
+
 ## 0.3.5
 
 ### Patch Changes
