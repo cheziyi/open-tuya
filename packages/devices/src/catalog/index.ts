@@ -186,6 +186,7 @@ import device_besttherm_nessaconnect_heater from "./besttherm_nessaconnect_heate
 import device_betterlife_bl1500_heater from "./betterlife_bl1500_heater.js";
 import device_bht002_galw_thermostat from "./bht002_galw_thermostat.js";
 import device_bht002_gblw_thermostat from "./bht002_gblw_thermostat.js";
+import device_biouv_oclearelite_poolcontroller from "./biouv_oclearelite_poolcontroller.js";
 import device_bkzo_modern_ceiling_fanlight from "./bkzo_modern_ceiling_fanlight.js";
 import device_blaupunkt_xboost_vacuum from "./blaupunkt_xboost_vacuum.js";
 import device_ble_adaprox_fingerbot from "./ble_adaprox_fingerbot.js";
@@ -290,6 +291,7 @@ import device_cct_modeless_lightbulb from "./cct_modeless_lightbulb.js";
 import device_cct_v1_lightbulb from "./cct_v1_lightbulb.js";
 import device_cecofry_5500_airfryer from "./cecofry_5500_airfryer.js";
 import device_cecotec_bigdry_4000_dehumidifier from "./cecotec_bigdry_4000_dehumidifier.js";
+import device_cecotec_conga11090_vacuum from "./cecotec_conga11090_vacuum.js";
 import device_cecotec_congas1970_vacuum from "./cecotec_congas1970_vacuum.js";
 import device_cecotec_congaz100_vacuum from "./cecotec_congaz100_vacuum.js";
 import device_cecotec_fan_light from "./cecotec_fan_light.js";
@@ -370,6 +372,7 @@ import device_devola_patio_heater from "./devola_patio_heater.js";
 import device_dewall_evcharger from "./dewall_evcharger.js";
 import device_dewenwils_hwlt05a_lightingtransformer from "./dewenwils_hwlt05a_lightingtransformer.js";
 import device_dewin_kws306wf_energymeter from "./dewin_kws306wf_energymeter.js";
+import device_deye_solar_aircon from "./deye_solar_aircon.js";
 import device_dhcsk03w_dehumidifier from "./dhcsk03w_dehumidifier.js";
 import device_dienmern_dm165a_noisemeter from "./dienmern_dm165a_noisemeter.js";
 import device_digma_disenseg1_gassensor from "./digma_disenseg1_gassensor.js";
@@ -1055,6 +1058,7 @@ import device_meaco_dd8l_pro_dehumidifier from "./meaco_dd8l_pro_dehumidifier.js
 import device_meacocool_mcseries_airconditioner from "./meacocool_mcseries_airconditioner.js";
 import device_meacofan_seftepro_aircirculator from "./meacofan_seftepro_aircirculator.js";
 import device_medion_life_p1002 from "./medion_life_p1002.js";
+import device_medion_p25_sf_fan from "./medion_p25_sf_fan.js";
 import device_medion_s10_vacuum from "./medion_s10_vacuum.js";
 import device_medion_s20_vacuum from "./medion_s20_vacuum.js";
 import device_medion_x10sw_vacuum from "./medion_x10sw_vacuum.js";
@@ -1303,6 +1307,7 @@ import device_princess_smart_air_cooler from "./princess_smart_air_cooler.js";
 import device_princess_tower_fan from "./princess_tower_fan.js";
 import device_prism_oasispro_fanlight from "./prism_oasispro_fanlight.js";
 import device_probreeze_airflo_pedestalfan from "./probreeze_airflo_pedestalfan.js";
+import device_probreeze_bladelesstower_fan from "./probreeze_bladelesstower_fan.js";
 import device_probreeze_pb20 from "./probreeze_pb20.js";
 import device_probreeze_pbd18wwf_dehumidifier from "./probreeze_pbd18wwf_dehumidifier.js";
 import device_probreeze_pbd23w_dehumidifier from "./probreeze_pbd23w_dehumidifier.js";
@@ -1998,6 +2003,7 @@ export const CATALOG: readonly TuyaDeviceEntry[] = [
   device_betterlife_bl1500_heater,
   device_bht002_galw_thermostat,
   device_bht002_gblw_thermostat,
+  device_biouv_oclearelite_poolcontroller,
   device_bkzo_modern_ceiling_fanlight,
   device_blaupunkt_xboost_vacuum,
   device_ble_adaprox_fingerbot,
@@ -2102,6 +2108,7 @@ export const CATALOG: readonly TuyaDeviceEntry[] = [
   device_cct_v1_lightbulb,
   device_cecofry_5500_airfryer,
   device_cecotec_bigdry_4000_dehumidifier,
+  device_cecotec_conga11090_vacuum,
   device_cecotec_congas1970_vacuum,
   device_cecotec_congaz100_vacuum,
   device_cecotec_fan_light,
@@ -2182,6 +2189,7 @@ export const CATALOG: readonly TuyaDeviceEntry[] = [
   device_dewall_evcharger,
   device_dewenwils_hwlt05a_lightingtransformer,
   device_dewin_kws306wf_energymeter,
+  device_deye_solar_aircon,
   device_dhcsk03w_dehumidifier,
   device_dienmern_dm165a_noisemeter,
   device_digma_disenseg1_gassensor,
@@ -2867,6 +2875,7 @@ export const CATALOG: readonly TuyaDeviceEntry[] = [
   device_meacocool_mcseries_airconditioner,
   device_meacofan_seftepro_aircirculator,
   device_medion_life_p1002,
+  device_medion_p25_sf_fan,
   device_medion_s10_vacuum,
   device_medion_s20_vacuum,
   device_medion_x10sw_vacuum,
@@ -3115,6 +3124,7 @@ export const CATALOG: readonly TuyaDeviceEntry[] = [
   device_princess_tower_fan,
   device_prism_oasispro_fanlight,
   device_probreeze_airflo_pedestalfan,
+  device_probreeze_bladelesstower_fan,
   device_probreeze_pb20,
   device_probreeze_pbd18wwf_dehumidifier,
   device_probreeze_pbd23w_dehumidifier,
