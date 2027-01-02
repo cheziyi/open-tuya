@@ -947,6 +947,7 @@ import device_kyvol_e30_vacuum from "./kyvol_e30_vacuum.js";
 import device_kyvol_ea200_humidifier from "./kyvol_ea200_humidifier.js";
 import device_kyvol_ea200v2_humidifier from "./kyvol_ea200v2_humidifier.js";
 import device_laresar_l6nex_vacuum from "./laresar_l6nex_vacuum.js";
+import device_ldatech_acj620w_gasalarm from "./ldatech_acj620w_gasalarm.js";
 import device_ldh7700_dehumidifier from "./ldh7700_dehumidifier.js";
 import device_lebenlang_lbl0380_heater from "./lebenlang_lbl0380_heater.js";
 import device_ledkia_fan_light from "./ledkia_fan_light.js";
@@ -1131,6 +1132,7 @@ import device_mty2_breaker from "./mty2_breaker.js";
 import device_multi_channel_switch from "./multi_channel_switch.js";
 import device_multi_leaf_dy_107_thermostat from "./multi_leaf_dy_107_thermostat.js";
 import device_multi_timer_powerstrip from "./multi_timer_powerstrip.js";
+import device_multiswitch_energy from "./multiswitch_energy.js";
 import device_mustool_mt15mt29_airbox from "./mustool_mt15mt29_airbox.js";
 import device_mycond_berg_dehumidifier from "./mycond_berg_dehumidifier.js";
 import device_mypin_6l_videopetfeeder from "./mypin_6l_videopetfeeder.js";
@@ -2764,6 +2766,7 @@ export const CATALOG: readonly TuyaDeviceEntry[] = [
   device_kyvol_ea200_humidifier,
   device_kyvol_ea200v2_humidifier,
   device_laresar_l6nex_vacuum,
+  device_ldatech_acj620w_gasalarm,
   device_ldh7700_dehumidifier,
   device_lebenlang_lbl0380_heater,
   device_ledkia_fan_light,
@@ -2948,6 +2951,7 @@ export const CATALOG: readonly TuyaDeviceEntry[] = [
   device_multi_channel_switch,
   device_multi_leaf_dy_107_thermostat,
   device_multi_timer_powerstrip,
+  device_multiswitch_energy,
   device_mustool_mt15mt29_airbox,
   device_mycond_berg_dehumidifier,
   device_mypin_6l_videopetfeeder,
